@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StarOdonto Manaus — Dra. Roseli Menegasso</title>
+<meta name="description" content="Clínica odontológica no Parque Dez de Novembro, Manaus. Implantes, ortodontia e harmonização facial. Agende pelo WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Figtree:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --ground:#FBFAF8; --panel:#FFFFFF; --ink:#182231; --ink-soft:#5C6879;
+    --rule:#E3E1DC; --brand:#2E4A6B; --brand-deep:#1E3350; --brand-wash:#EAEFF5;
+    --gold:#B08D4F;
+    --disp:"Newsreader",Georgia,serif; --body:"Figtree",-apple-system,"Segoe UI",sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --ground:#101620; --panel:#18202C; --ind:#000; --ink:#E9EDF2; --ink-soft:#9BA8B8;
+    --rule:#28313F; --brand:#8AB4DE; --brand-deep:#B3D0EC; --brand-wash:#1A2634; --gold:#D9B77A;
+  }}
+  :root[data-theme="dark"]{
+    --ground:#101620; --panel:#18202C; --ink:#E9EDF2; --ink-soft:#9BA8B8;
+    --rule:#28313F; --brand:#8AB4DE; --brand-deep:#B3D0EC; --brand-wash:#1A2634; --gold:#D9B77A;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);line-height:1.62;}
+  img{max-width:100%}
+  .demo{background:var(--ink);color:var(--ground);font-size:.7rem;letter-spacing:.07em;
+    text-transform:uppercase;text-align:center;padding:.5rem .9rem;font-weight:500;}
+  .wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem 7rem;}
+  .todo{border-bottom:1px dotted var(--gold);}
+
+  nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    padding:1.4rem 0;border-bottom:1px solid var(--rule);flex-wrap:wrap;}
+  .mark{font-family:var(--disp);font-weight:600;font-size:1.35rem;letter-spacing:-.01em;}
+  .mark em{font-style:normal;color:var(--brand);}
+  nav .tel{font-size:.9rem;color:var(--ink-soft);}
+
+  header{padding:3.5rem 0 3rem;display:grid;gap:2.5rem;grid-template-columns:1fr;}
+  @media(min-width:52rem){header{grid-template-columns:1.15fr .85fr;align-items:center;gap:3.5rem;}}
+  .eyebrow{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--brand);font-weight:700;margin:0 0 1rem;}
+  h1{font-family:var(--disp);font-weight:600;font-size:clamp(2.1rem,6vw,3.3rem);
+    line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance;}
+  .sub{font-size:1.06rem;color:var(--ink-soft);margin:1.1rem 0 1.9rem;max-width:34rem;}
+  .actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{font-weight:700;font-size:.95rem;text-decoration:none;padding:.85rem 1.5rem;
+    border-radius:2rem;display:inline-block;}
+  .btn-1{background:var(--brand);color:var(--ground);}
+  .btn-1:hover{background:var(--brand-deep);}
+  .btn-2{border:1px solid var(--rule);color:var(--ink);}
+  .btn-2:hover{border-color:var(--brand);color:var(--brand);}
+  .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+
+  .shot{background:var(--brand-wash);border-radius:1.25rem;aspect-ratio:4/5;
+    display:flex;align-items:flex-end;padding:1.5rem;position:relative;overflow:hidden;}
+  .shot span{font-family:var(--disp);font-size:.95rem;color:var(--brand);position:relative;}
+  .shot::before{content:"";position:absolute;inset:-28% -12% auto auto;width:72%;aspect-ratio:1;
+    border-radius:50%;background:var(--brand);opacity:.14;}
+
+  section{padding:3.2rem 0;border-top:1px solid var(--rule);}
+  h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.5rem,3.6vw,2rem);
+    margin:0 0 1.8rem;letter-spacing:-.015em;}
+
+  .svc{display:grid;grid-template-columns:1fr;}
+  @media(min-width:44rem){.svc{grid-template-columns:1fr 1fr;column-gap:3rem;}}
+  .svc div{display:flex;gap:1rem;align-items:baseline;padding:1rem 0;border-bottom:1px solid var(--rule);}
+  .svc b{font-family:var(--disp);font-weight:600;font-size:.95rem;color:var(--brand);
+    min-width:1.9rem;font-variant-numeric:tabular-nums;}
+  .svc p{margin:0;}
+  .svc p small{display:block;color:var(--ink-soft);font-size:.87rem;margin-top:.1rem;}
+
+  .score{display:flex;align-items:baseline;gap:.65rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+  .score b{font-family:var(--disp);font-size:2.5rem;font-weight:600;line-height:1;
+    font-variant-numeric:tabular-nums;}
+  .stars{color:var(--gold);letter-spacing:.14em;font-size:.9rem;}
+  .score span{color:var(--ink-soft);font-size:.95rem;}
+  .revs{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+  @media(min-width:44rem){.revs{grid-template-columns:repeat(3,1fr);}}
+  .rev{background:var(--panel);border:1px solid var(--rule);border-radius:.9rem;
+    padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;}
+  .rev p{margin:0;font-size:.95rem;}
+  .rev cite{font-style:normal;font-size:.83rem;color:var(--ink-soft);margin-top:auto;}
+
+  .info{display:grid;gap:1.6rem 3rem;grid-template-columns:1fr;}
+  @media(min-width:44rem){.info{grid-template-columns:1fr 1fr;}}
+  .info h3{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--brand);margin:0 0 .6rem;font-weight:700;}
+  .info p{margin:0 0 .5rem;}
+  .info a{color:var(--brand);}
+  table{border-collapse:collapse;width:100%;font-size:.95rem;}
+  td{padding:.45rem 0;border-bottom:1px solid var(--rule);}
+  td:last-child{text-align:right;color:var(--ink-soft);font-variant-numeric:tabular-nums;}
+
+  footer{border-top:1px solid var(--rule);padding-top:1.5rem;margin-top:3rem;
+    font-size:.85rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;}
+
+  .float{position:fixed;right:1rem;bottom:1rem;z-index:9;background:var(--brand);
+    color:var(--ground);text-decoration:none;font-weight:700;font-size:.95rem;
+    padding:.9rem 1.4rem;border-radius:2rem;box-shadow:0 6px 24px rgba(0,0,0,.24);}
+  .float:hover{background:var(--brand-deep);}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="demo">Demonstração — não é o site oficial da clínica</div>
+
+<div class="wrap">
+
+  <nav>
+    <div class="mark">Star<em>Odonto</em></div>
+    <div class="tel">Parque Dez de Novembro, Manaus &middot; (92) 98135-8135</div>
+  </nav>
+
+  <header>
+    <div>
+      <p class="eyebrow">Clínica Odontológica &middot; Dra. Roseli Menegasso</p>
+      <h1>Marque sua consulta pelo WhatsApp, sem precisar ligar.</h1>
+      <p class="sub">Implantes, ortodontia e harmonização facial no Parque Dez de Novembro. Estacionamento na frente da clínica.</p>
+      <div class="actions">
+        <a class="btn btn-1" href="https://wa.me/5592981358135">Agendar pelo WhatsApp</a>
+        <a class="btn btn-2" href="#onde">Como chegar</a>
+      </div>
+    </div>
+    <div class="shot"><span>foto real da clínica<br>entra aqui</span></div>
+  </header>
+
+  <section>
+    <h2>Tratamentos</h2>
+    <div class="svc">
+      <div><b>01</b><p>Implantes dentários<small>Avaliação e planejamento individual</small></p></div>
+      <div><b>02</b><p>Ortodontia<small>Aparelho fixo e alinhadores</small></p></div>
+      <div><b>03</b><p>Harmonização facial<small>Procedimentos estéticos faciais</small></p></div>
+      <div><b>04</b><p class="todo">Clareamento dental<small>confirmar com a clínica</small></p></div>
+      <div><b>05</b><p class="todo">Limpeza e prevenção<small>confirmar com a clínica</small></p></div>
+      <div><b>06</b><p class="todo">Próteses<small>confirmar com a clínica</small></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>O que os pacientes dizem</h2>
+    <div class="score">
+      <b>4,9</b>
+      <span class="stars">★★★★★</span>
+      <span>314 avaliações no Google</span>
+    </div>
+    <div class="revs">
+      <div class="rev"><span class="stars">★★★★★</span><p>“Dra muito simpática e cuidadosa.”</p><cite>Vitória Fernanda</cite></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>“Adorei o atendimento. Pessoal muito gente boa e também excelentes profissionais.”</p><cite>Greice Martins</cite></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>“Parabéns aos dentistas que trabalham com tanta dedicação e atenção!”</p><cite>Chryslei Rodrigues</cite></div>
+    </div>
+  </section>
+
+  <section id="onde">
+    <h2>Onde e quando</h2>
+    <div class="info">
+      <div>
+        <h3>Endereço</h3>
+        <p>R. Penetração, 351 — Parque Dez de Novembro<br>Manaus / AM — CEP 69055-360</p>
+        <p>Estacionamento na frente da clínica.</p>
+        <p><a href="https://www.google.com/maps/search/StarOdonto+Manaus+R.+Penetra%C3%A7%C3%A3o+351">Abrir no Google Maps</a></p>
+      </div>
+      <div>
+        <h3>Atendimento</h3>
+        <table>
+          <tr><td>Segunda-feira</td><td>a partir das 08h</td></tr>
+          <tr><td class="todo">Terça a sexta</td><td class="todo">confirmar</td></tr>
+          <tr><td class="todo">Sábado</td><td class="todo">confirmar</td></tr>
+        </table>
+        <p style="margin-top:.8rem"><a href="https://wa.me/5592981358135">Falar no WhatsApp</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>StarOdonto — Dra. Roseli Menegasso</span>
+    <span>R. Penetração, 351 — Manaus / AM</span>
+    <span>(92) 98135-8135</span>
+  </footer>
+
+</div>
+
+<a class="float" href="https://wa.me/5592981358135">Agendar no WhatsApp</a>
+</body>
+</html>
